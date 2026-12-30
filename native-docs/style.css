@@ -1,0 +1,125 @@
+/* Native Docs: the homepage and the privacy policy. Nothing here loads from another server. */
+:root {
+  color-scheme: light dark;
+  --bg: #fff; --ink: #0d0d0f; --soft: #5f5f66; --line: #e4e4e8; --desk: #f2f2f5; --sheet: #fff;
+  --accent: #0071e3; --wrong: #d92d20;
+  --shadow: 0 0 0 1px #0000001a, 0 2px 6px #0000000f, 0 32px 80px -12px #00000038;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0a0b; --ink: #f4f4f6; --soft: #a0a0a8; --line: #29292d; --desk: #151517; --sheet: #1f1f22;
+    --accent: #2e96ff; --wrong: #ff6b5e;
+    --shadow: 0 0 0 1px #ffffff24, 0 32px 80px -12px #000;
+  }
+}
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1192px; margin-inline: auto; padding-inline: max(24px, 4vw); }
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+h1, h2, .big { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; text-wrap: balance; }
+a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 30%, transparent); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: currentColor; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.soft { color: var(--soft); }
+
+/* Top */
+.top { display: flex; align-items: center; justify-content: space-between; padding-block: 22px; font-size: 15px; }
+.top a { text-decoration: none; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; }
+.brand img { width: 30px; height: 30px; display: block; }
+.top nav a { color: var(--soft); padding-block: 10px; }
+.top nav a:hover, .top nav a[aria-current] { color: var(--ink); }
+
+/* Opening */
+.hero { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); gap: 32px 56px; align-items: end; padding-block: clamp(48px, 8vw, 104px) clamp(40px, 5vw, 64px); }
+h1 { font-size: clamp(40px, 6.8vw, 90px); line-height: 1; letter-spacing: -.045em; font-weight: 600; }
+.caret { display: inline-block; width: .085em; height: .82em; margin-left: .07em; border-radius: 1em; background: var(--accent); vertical-align: -.1em; animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.hero p { font-size: 19px; line-height: 1.5; }
+.hero .soft { font-size: 15px; margin-top: 14px; }
+
+/* The app */
+.window { position: relative; border-radius: clamp(10px, 1.4vw, 18px); overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 1240 / 800; background: var(--desk); }
+.window img { display: block; width: 100%; height: 100%; }
+.window i { position: absolute; top: 2.55%; width: 1.13%; aspect-ratio: 1; border-radius: 50%; background: #ff5f57; left: 1.65%; }
+.window i + i { left: 3.5%; background: #febc2e; }
+.window i + i + i { left: 5.35%; background: #28c840; }
+
+/* Sections */
+section { margin-top: clamp(96px, 13vw, 176px); }
+h2 { font-size: clamp(34px, 4.8vw, 58px); line-height: 1.04; letter-spacing: -.035em; font-weight: 600; max-width: 17ch; }
+
+/* The typo */
+.typo { background: var(--desk); padding-block: clamp(64px, 8vw, 112px); }
+.typo .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 40px 72px; align-items: center; }
+.typo .text p { margin-top: 20px; max-width: 32em; }
+.sheet { background: var(--sheet); border-radius: 4px; box-shadow: 0 0 0 1px var(--line), 0 18px 50px -18px #0000002e; padding: clamp(24px, 3.4vw, 44px); }
+.sheet label { display: block; font-size: 14px; color: var(--soft); }
+.sheet textarea {
+  display: block; width: 100%; margin-top: 10px; padding: 0; border: 0; outline: 0; resize: none; overflow: hidden; background: none; color: inherit; caret-color: var(--accent);
+  font: 400 clamp(24px, 2.7vw, 32px)/1.35 Arial, Helvetica, sans-serif; field-sizing: content;
+}
+.sheet:focus-within { box-shadow: 0 0 0 2px var(--accent), 0 18px 50px -18px #0000002e; }
+.fix { font: inherit; font-size: 15px; color: #fff; background: var(--accent); border: 0; border-radius: 99px; padding: 11px 18px; min-height: 44px; margin-top: 20px; cursor: pointer; }
+@media (prefers-color-scheme: dark) { .fix { background: #0071e3; } }
+.sent { margin-top: 28px; border-top: 1px solid var(--line); font-size: 15px; }
+.sent div { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 16px; padding-top: 16px; }
+.sent dt { color: var(--soft); }
+.sent del { color: var(--wrong); text-decoration-thickness: 1px; }
+.sent ins { color: var(--accent); text-decoration: none; }
+.sent del, .sent ins { font-family: Arial, Helvetica, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 700; }
+
+/* Rows: a label and what it means */
+.rows { border-bottom: 1px solid var(--line); }
+.rows > div { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 6px clamp(32px, 5vw, 72px); padding-block: 34px; border-top: 1px solid var(--line); }
+.rows dt, .rows h2 { font-size: 17px; font-weight: 600; letter-spacing: 0; line-height: 1.4; padding-top: .35em; }
+.rows dd { max-width: 38em; }
+.rows .big { font-size: clamp(22px, 2.3vw, 28px); line-height: 1.28; letter-spacing: -.018em; font-weight: 500; }
+.rows .big + p { margin-top: 10px; color: var(--soft); }
+
+/* What it asks for */
+.asks { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 40px 72px; }
+.asks .text p { margin-top: 20px; max-width: 30em; }
+.asks dl > div { padding-block: 22px; border-top: 1px solid var(--line); }
+.asks dl > div:last-child { border-bottom: 1px solid var(--line); }
+.asks dt { font-weight: 600; }
+.asks dd { color: var(--soft); margin-top: 3px; }
+
+footer { margin-top: clamp(96px, 12vw, 152px); padding-block: 28px 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--soft); }
+footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px 48px; }
+footer nav { display: flex; gap: 24px; }
+
+/* The policy */
+.policy .opening { padding-block: clamp(48px, 7vw, 88px) clamp(48px, 6vw, 72px); }
+.policy h1 { font-size: clamp(42px, 6.4vw, 76px); }
+.policy .opening .big { font-size: clamp(22px, 2.6vw, 30px); line-height: 1.32; letter-spacing: -.018em; max-width: 29em; margin-top: 28px; text-wrap: pretty; }
+.policy .opening .soft { margin-top: 18px; font-size: 15px; }
+.policy .rows > div { padding-block: 36px; }
+.policy .rows h2 { max-width: none; padding-top: 0; }
+.policy .rows p + p, .policy .rows ul + p, .policy .rows p + ul { margin-top: 14px; }
+.policy ul { padding-left: 1.15em; }
+.policy li + li { margin-top: 8px; }
+.policy li::marker { color: var(--soft); }
+.policy code { font: .88em ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; }
+
+@media (max-width: 820px) {
+  .hero, .typo .wrap, .asks { grid-template-columns: minmax(0, 1fr); }
+  .rows > div { grid-template-columns: minmax(0, 1fr); padding-block: 28px; }
+  .rows dt { padding: 0; color: var(--soft); }
+  .hero p { max-width: 32em; }
+}
+@media (max-width: 600px) {
+  /* A wide window would be too small to read, so a phone gets a picture of a narrow one. */
+  .window { aspect-ratio: 600 / 700; }
+  .window i { top: 2.8%; width: 2.33%; left: 3.4%; }
+  .window i + i { left: 7.2%; }
+  .window i + i + i { left: 11%; }
+  .sent div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  footer .wrap { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .caret { animation: none; } html { scroll-behavior: auto; } }

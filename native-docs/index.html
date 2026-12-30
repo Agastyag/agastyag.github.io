@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Native Docs: your Google Docs in a real app</title>
+<meta name="description" content="Native Docs opens your Google Docs in a fast desktop app. It works offline, syncs both ways, and changes only what you change.">
+<link rel="canonical" href="https://agastya.fyi/native-docs/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://agastya.fyi/native-docs/">
+<meta property="og:title" content="Native Docs">
+<meta property="og:description" content="Your Google Docs in a real app. Fast, there when you're offline, and careful with your formatting.">
+<meta property="og:image" content="https://agastya.fyi/native-docs/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="30" height="30">Native Docs</a>
+  <nav><a href="privacy/">Privacy</a></nav>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <h1>Your Google&nbsp;Docs, in&nbsp;a&nbsp;real&nbsp;app<span class="caret" aria-hidden="true"></span></h1>
+      <div>
+        <p>Native Docs opens the documents in your Google Drive in a fast app on your computer. Work offline, sync both ways, and never lose formatting to a conversion.</p>
+        <p class="soft">Being tested on the Mac, with Windows to follow. It isn’t open to everyone yet.</p>
+      </div>
+    </div>
+
+    <div class="window">
+      <picture>
+        <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/window-dark-phone.webp" width="1200" height="1400">
+        <source media="(max-width: 600px)" srcset="assets/window-light-phone.webp" width="1200" height="1400">
+        <source media="(prefers-color-scheme: dark)" srcset="assets/window-dark-small.webp 1240w, assets/window-dark.webp 2480w" sizes="(max-width: 1192px) 92vw, 1096px">
+        <img src="assets/window-light.webp" srcset="assets/window-light-small.webp 1240w, assets/window-light.webp 2480w" sizes="(max-width: 1192px) 92vw, 1096px" width="2480" height="1600" alt="Native Docs with a launch plan open: document tabs on the left, the familiar toolbar and ruler on top, and a page with a checklist, a table, and chips for people and dates.">
+      </picture>
+      <i></i><i></i><i></i>
+    </div>
+  </div>
+
+  <section class="typo">
+    <div class="wrap">
+      <div class="text">
+        <h2>Fix a typo, and only the typo changes.</h2>
+        <p>Native Docs never converts your document. It sends Google the characters you changed and leaves the rest alone.</p>
+        <p class="soft">I fixed this typo in a launch plan twice. In Native Docs, one thing changed: the typo. By way of a Word file and back, date chips turned into plain text, checkboxes into dots, and a document tab was gone.</p>
+      </div>
+      <div class="sheet">
+        <label for="line">Try it. Nothing you type here leaves this page.</label>
+        <textarea id="line" rows="2" spellcheck="true" autocomplete="off" autocapitalize="off">Teams will recieve access in three waves.</textarea>
+        <button class="fix" id="fix" type="button">Fix the typo</button>
+        <dl class="sent">
+          <div><dt>Goes to Google</dt><dd id="sent" aria-live="polite">Nothing yet</dd></div>
+          <div><dt>Stays as it is</dt><dd>Every font, chip, checkbox, table, comment and suggestion</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <dl class="rows">
+      <div>
+        <dt>Offline</dt>
+        <dd><p class="big">Your documents are there when the internet isn’t.</p>
+        <p>The 30 most recent ones and those you starred are kept on your computer. What you write on a plane is sent when you’re back online.</p></dd>
+      </div>
+      <div>
+        <dt>In sync</dt>
+        <dd><p class="big">Type in the app, and it’s in Google Docs seconds later.</p>
+        <p>Other people’s edits appear while you type. If two of you change the same paragraph, both edits are merged. Recents, Starred and Shared match your Google Drive.</p></dd>
+      </div>
+      <div>
+        <dt>Familiar</dt>
+        <dd><p class="big">Nothing new to learn.</p>
+        <p>The same menus, tools, ruler, document tabs, outline and shortcuts as in Google Docs, in a calm window where the page comes first.</p></dd>
+      </div>
+      <div>
+        <dt>Fast</dt>
+        <dd><p class="big">An 80,000-word document opens in half a second.</p>
+        <p>From starting the app to a window with the document in it: 0.49 seconds, the median of 8 starts on a MacBook Pro with M2 Pro.</p></dd>
+      </div>
+      <div>
+        <dt>Still to come</dt>
+        <dd><p class="big">Comments, accepting suggestions, and adding headers and footnotes.</p>
+        <p>What’s already in a document stays there untouched, and one menu item opens it in Google Docs for the rest.</p></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="wrap asks">
+    <div class="text">
+      <h2>What it asks Google for, and why.</h2>
+      <p>Native Docs has no server. Your documents go straight between your computer and Google. Nobody sits in between, not even me.</p>
+      <p>You can also give it only the documents you pick.</p>
+      <p><a href="privacy/">Read the privacy policy</a></p>
+    </div>
+    <dl>
+      <div><dt>See, edit and create your Google Docs documents</dt><dd>To open them, save your edits, and make new ones.</dd></div>
+      <div><dt>See and manage details of your Google Drive files</dt><dd>To list your documents under Recents, Starred and Shared, and to rename and star them.</dd></div>
+      <div><dt>Your name and email address</dt><dd>To show which account you’re signed in to.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Made by <a href="/">Agastya Gupta</a>. Native Docs is an independent app that Google hasn’t made or endorsed. Google Docs and Google Drive are trademarks of Google LLC.</p>
+    <nav><a href="privacy/">Privacy policy</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+  const line = document.getElementById('line'), sent = document.getElementById('sent'), fix = document.getElementById('fix');
+  const before = 'Teams will recieve access in three waves.', after = 'Teams will receive access in three waves.';
+  const part = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
+  // What differs between the two texts: the start and the end they share are left out.
+  function show() {
+    const now = line.value;
+    let a = 0, b = 0;
+    while (a < before.length && a < now.length && before[a] === now[a]) a++;
+    while (b < before.length - a && b < now.length - a && before.at(-1 - b) === now.at(-1 - b)) b++;
+    const gone = before.slice(a, before.length - b), added = now.slice(a, now.length - b);
+    if (gone && added) sent.replaceChildren(part('del', gone), ' becomes ', part('ins', added));
+    else if (gone) sent.replaceChildren('Remove ', part('del', gone));
+    else if (added) sent.replaceChildren('Add ', part('ins', added));
+    else sent.replaceChildren('Nothing yet');
+    fix.textContent = now === before ? 'Fix the typo' : 'Start over';
+    line.style.height = 'auto';
+    line.style.height = line.scrollHeight + 'px';
+  }
+  line.addEventListener('input', show);
+  fix.addEventListener('click', () => { line.value = line.value === before ? after : before; show(); });
+  addEventListener('resize', show);
+  line.value = before;
+  show();
+}
+</script>
+</body>
+</html>
